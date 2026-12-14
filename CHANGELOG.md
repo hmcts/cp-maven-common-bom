@@ -6,6 +6,11 @@ on [Keep a CHANGELOG](http://keepachangelog.com/). This project adheres to
 
 ## [Unreleased]
 
+## [25.104.6] - 2026-12-14
+### Changed
+- Update the parent `maven-parent-pom` to 25.104.3, whose coveralls plugin now resolves its `jakarta.xml.bind-api`
+  dependency (2.3.3)
+
 ## [25.104.5] - 2026-11-26
 ### Changed
 - `com.sun.xml.bind:jaxb-impl` 2.3.1 → 4.0.6 and `com.sun.xml.bind:jaxb-core` 2.3.0.1 → 4.0.6, through the new
